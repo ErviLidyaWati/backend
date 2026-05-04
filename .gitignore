@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+dist/
+.env
+*.log
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
